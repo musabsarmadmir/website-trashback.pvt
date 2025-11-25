@@ -6,7 +6,6 @@ import Hero from "@/components/sections/hero"
 import HowItWorks from "@/components/sections/how-it-works"
 import Incentives from "@/components/sections/incentives"
 import ImpactMetrics from "@/components/sections/impact-metrics"
-import Pricing from "@/components/sections/pricing"
 import Contact from "@/components/sections/contact"
 import Footer from "@/components/footer"
 
@@ -64,7 +63,6 @@ export default function Home() {
           <HowItWorks />
           <Incentives />
           <ImpactMetrics />
-          <Pricing />
           <Contact />
         </main>
       </div>

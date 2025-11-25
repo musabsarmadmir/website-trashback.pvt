@@ -79,7 +79,7 @@ export default function Footer() {
               LinkedIn
             </a>
             <a href="#" className="text-foreground/60 hover:text-foreground transition">
-              Facebook
+              Instagram
             </a>
           </div>
         </div>

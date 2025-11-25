@@ -9,7 +9,6 @@ export const metadata: Metadata = {
   title: "TrashBack - Smart Waste Collection & Recycling",
   description:
     "Turn your waste into rewards with TrashBack. Tech-enabled waste collection service with incentive-driven recycling.",
-  generator: "v0.app",
   icons: {
     icon: [
       {

@@ -41,15 +41,15 @@ export default function Contact() {
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mt-12">
           <div>
             <p className="font-semibold text-foreground mb-1">Email</p>
-            <p className="text-sm text-foreground/60">hello@trashback.io</p>
+            <p className="text-sm text-foreground/60">l235526@lhr.nu.edu.pk</p>
           </div>
           <div>
             <p className="font-semibold text-foreground mb-1">Phone</p>
-            <p className="text-sm text-foreground/60">+1 (555) 123-4567</p>
+            <p className="text-sm text-foreground/60">+92 (329) 087-8920</p>
           </div>
           <div>
             <p className="font-semibold text-foreground mb-1">Location</p>
-            <p className="text-sm text-foreground/60">San Francisco, CA</p>
+            <p className="text-sm text-foreground/60">852, Block-B, Faisal Town, Lahore, Punjab 54000, Pakistan</p>
           </div>
         </div>
       </div>
